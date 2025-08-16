@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import com.jfoenix.controls.JFXButton?>
+<?import com.jfoenix.controls.JFXTextField?>
+<?import java.lang.String?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Tooltip?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+<?language rexx?>
+
+<BorderPane prefHeight="266.0" prefWidth="321.0" style="-fx-border-color: #3498DB;" xmlns="http://javafx.com/javafx/15.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.Descuentos">
+   <center>
+<VBox id="VBox" alignment="CENTER" spacing="5.0" BorderPane.alignment="CENTER">
+<children>
+<AnchorPane id="dark-blue2" minHeight="-1.0" minWidth="-1.0" VBox.vgrow="ALWAYS">
+<children>
+<VBox id="VBox" alignment="CENTER" spacing="5.0" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+<children>
+<HBox VBox.vgrow="ALWAYS">
+<children>
+<VBox prefHeight="534.0" prefWidth="1159.0" spacing="0.0" HBox.hgrow="ALWAYS">
+<children>
+<HBox prefHeight="32.0" prefWidth="976.0" VBox.vgrow="ALWAYS">
+                                       <VBox.margin>
+                                          <Insets top="10.0" />
+                                       </VBox.margin>
+                                       <children>
+                                          <JFXTextField fx:id="txtDescuento" prefHeight="27.0" prefWidth="93.0" promptText="Descuento (%)">
+                                             <HBox.margin>
+                                                <Insets left="75.0" top="35.0" />
+                                             </HBox.margin>
+                                             <tooltip>
+                                                <Tooltip text="Descuento en porcentual" />
+                                             </tooltip>
+                                          </JFXTextField>
+                                       </children>
+</HBox>
+<HBox alignment="TOP_CENTER" prefHeight="46.0" prefWidth="1000.0" spacing="5.0">
+<children>
+                                          <JFXButton fx:id="btnEnviar" prefHeight="33.0" prefWidth="153.0" text="Enviar a microVisus">
+                                             <HBox.margin>
+                                                <Insets left="150.0" />
+                                             </HBox.margin>
+                                             <styleClass>
+                                                <String fx:value="btn" />
+                                                <String fx:value="btn-agregar" />
+                                             </styleClass>
+                                          </JFXButton>
+</children>
+<padding>
+<Insets bottom="5.0" top="5.0" />
+</padding>
+                                       <VBox.margin>
+                                          <Insets />
+                                       </VBox.margin>
+</HBox>
+</children>
+<padding>
+<Insets left="5.0" />
+</padding>
+</VBox>
+</children>
+</HBox>
+</children>
+</VBox>
+</children>
+</AnchorPane>
+</children>
+</VBox>
+   </center>
+   <top>
+      <Pane prefHeight="55.0" prefWidth="1165.0" style="-fx-background-color: #212121;" BorderPane.alignment="CENTER">
+         <children>
+            <Label layoutX="95.0" layoutY="-3.0" text="micro Visus">
+               <font>
+                  <Font name="System Bold Italic" size="24.0" />
+               </font>
+            </Label>
+            <Label layoutX="127.0" layoutY="32.0" text="Área de Descuentos">
+               <font>
+                  <Font name="System Bold Italic" size="13.0" />
+               </font>
+            </Label>
+         </children>
+      </Pane>
+   </top>
+   <bottom>
+      <Pane prefHeight="26.0" prefWidth="600.0" style="-fx-background-color: #212121;" BorderPane.alignment="CENTER">
+         <children>
+            <Label layoutX="273.0" layoutY="5.0" text="Ver. 2.0">
+               <font>
+                  <Font name="System Italic" size="11.0" />
+               </font>
+            </Label>
+            <Label layoutX="3.0" layoutY="5.0" prefHeight="16.0" prefWidth="149.0" text="© 2021 * Dignitas Software">
+               <font>
+                  <Font name="System Italic" size="11.0" />
+               </font>
+            </Label>
+         </children>
+         <BorderPane.margin>
+            <Insets />
+         </BorderPane.margin>
+      </Pane>
+   </bottom>
+</BorderPane>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import com.jfoenix.controls.JFXButton?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="232.0" prefWidth="293.0" style="-fx-border-color: #3498DB;" xmlns="http://javafx.com/javafx/15.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.FormaPago">
+   <children>
+      <Label alignment="CENTER" layoutX="14.0" layoutY="6.0" prefHeight="55.0" prefWidth="551.0" style="-fx-background-color: black;" text="FORMA DE PAGO" textAlignment="CENTER" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+         <font>
+            <Font name="System Bold" size="17.0" />
+         </font>
+      </Label>
+      <HBox layoutY="56.0" prefHeight="117.0" prefWidth="293.0" spacing="3.0">
+         <children>
+            <JFXButton fx:id="btnEfectivo" defaultButton="true" prefHeight="113.0" prefWidth="155.0" styleClass="btnEfectivo" text="EFECTIVO">
+               <HBox.margin>
+                  <Insets bottom="2.0" top="2.0" />
+               </HBox.margin>
+            </JFXButton>
+            <VBox prefHeight="117.0" prefWidth="179.0" spacing="5.0">
+               <children>
+                  <JFXButton fx:id="btnDebito" prefHeight="64.0" prefWidth="148.0" styleClass="btnDebito" text="TARJETA DÉBITO" />
+                  <JFXButton fx:id="btnCredito" prefHeight="64.0" prefWidth="148.0" styleClass="btnCredito" text="TARJETA CRÉDITO" />
+               </children>
+               <padding>
+                  <Insets bottom="2.0" left="2.0" right="2.0" top="2.0" />
+               </padding>
+            </VBox>
+         </children>
+         <padding>
+            <Insets bottom="2.0" left="5.0" right="2.0" top="2.0" />
+         </padding>
+      </HBox>
+      <JFXButton fx:id="btnCobrar" defaultButton="true" layoutX="92.0" layoutY="178.0" prefHeight="45.0" prefWidth="92.0" ripplerFill="BLACK" style="-fx-background-color: #2cd45c; -fx-text-fill: Black;" text="Cobrar" />
+      <JFXButton fx:id="btnCancelar" layoutX="192.0" layoutY="178.0" prefHeight="45.0" prefWidth="92.0" ripplerFill="BLACK" style="-fx-background-color: #bcbcbc; -fx-text-fill: Black;" text="Cancelar" />
+   </children>
+   <padding>
+      <Insets bottom="1.0" left="1.0" right="1.0" top="1.0" />
+   </padding>
+</AnchorPane>
